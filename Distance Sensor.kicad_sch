@@ -1193,6 +1193,12 @@
 		(uuid "1274106e-6294-4251-880c-a33bac35def6")
 	)
 	(junction
+		(at 132.08 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52ecc049-5c22-433d-bfdf-41beb941c219")
+	)
+	(junction
 		(at 195.58 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1234,6 +1240,10 @@
 		(color 0 0 0 0)
 		(uuid "f61dec99-e7fe-4640-9cb8-19d1623ab1c9")
 	)
+	(no_connect
+		(at 119.38 101.6)
+		(uuid "6eee6ea0-7838-4a9d-95cf-b765fbbd509e")
+	)
 	(wire
 		(pts
 			(xy 153.67 92.71) (xy 153.67 93.98)
@@ -1243,16 +1253,6 @@
 			(type default)
 		)
 		(uuid "03f734ea-581b-4de8-a978-a79e9572ba35")
-	)
-	(wire
-		(pts
-			(xy 119.38 101.6) (xy 119.38 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0603685f-ab38-472b-8646-a7515b2995bd")
 	)
 	(wire
 		(pts
@@ -1353,6 +1353,26 @@
 			(type default)
 		)
 		(uuid "35423bb0-8738-4aa4-8173-0649525bc60c")
+	)
+	(wire
+		(pts
+			(xy 132.08 105.41) (xy 139.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da23b555-52ca-44b9-b8da-098a73b33d44")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac9def08-27f8-49c2-aaa0-1d96ac2b9664")
 	)
 	(wire
 		(pts
@@ -1546,16 +1566,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 85.09) (xy 209.55 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "943aef6d-2a51-4512-b4f2-e7634a431bcc")
-	)
-	(wire
-		(pts
 			(xy 195.58 97.79) (xy 195.58 101.6)
 		)
 		(stroke
@@ -1593,16 +1603,6 @@
 			(type default)
 		)
 		(uuid "bced4397-683f-4794-acd8-0c6dedd6da36")
-	)
-	(wire
-		(pts
-			(xy 195.58 85.09) (xy 195.58 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0966e24-b702-40c8-8079-3122acb5a7ca")
 	)
 	(wire
 		(pts
@@ -2288,72 +2288,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 209.55 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b353593-d04e-496a-95fc-c43ce8f4ca0f")
-		(property "Reference" "#PWR071"
-			(at 209.55 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 209.55 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 209.55 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "40757977-5b4d-4fae-b047-a926d1357436")
-		)
-		(instances
-			(project "distance_sensor_module"
-				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/89041293-9a5e-4723-af11-deabd26cc7a9"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 153.67 88.9 0)
 		(unit 1)
@@ -2556,72 +2490,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 195.58 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6064be18-42e3-478a-a4cf-4852d7efaa4c")
-		(property "Reference" "#PWR073"
-			(at 195.58 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 195.58 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 195.58 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "52b3ffa2-1a12-4873-8ad1-e44412774e88")
-		)
-		(instances
-			(project "distance_sensor_module"
-				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/89041293-9a5e-4723-af11-deabd26cc7a9"
-					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:FerriteBead_Small")
 		(at 215.9 88.9 90)
 		(unit 1)
@@ -2639,7 +2507,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead_Small"
+		(property "Value" "BLM15PX601SN1D"
 			(at 215.8619 85.09 90)
 			(effects
 				(font
@@ -3170,6 +3038,72 @@
 			(project "distance_sensor_module"
 				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/89041293-9a5e-4723-af11-deabd26cc7a9"
 					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "731f1833-6cb4-47c4-ad3e-482fcded51c6")
+		(property "Reference" "#PWR071"
+			(at 139.7 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "94cd44e6-cbe7-4fe6-a48f-50da7753bde6")
+		)
+		(instances
+			(project "distance_sensor_module"
+				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/89041293-9a5e-4723-af11-deabd26cc7a9"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)

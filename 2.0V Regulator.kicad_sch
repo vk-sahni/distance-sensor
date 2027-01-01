@@ -1335,7 +1335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TCR3UF20A_LM_CT:QFN2x2x1p6_MPM3811_MNP"
+		(property "Footprint" "Package_TO_SOT_SMD:SC-74A-5_1.55x2.9mm_P0.95mm"
 			(at 114.3 91.44 0)
 			(effects
 				(font

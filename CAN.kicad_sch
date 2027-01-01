@@ -1104,54 +1104,34 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:DMN67D7L"
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "DMN67D7L"
-				(at 5.08 0 0)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.diodes.com/assets/Datasheets/DMN67D7L.pdf"
-				(at 5.08 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "0.21A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -1160,7 +1140,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "N-Channel MOSFET"
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1169,7 +1149,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1178,22 +1158,28 @@
 					(hide yes)
 				)
 			)
-			(symbol "DMN67D7L_0_1"
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
 				(polyline
 					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
+						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -1203,46 +1189,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
 					(stroke
 						(width 0)
 						(type default)
@@ -1251,10 +1201,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
 					(stroke
 						(width 0)
 						(type default)
@@ -1263,21 +1213,10 @@
 						(type outline)
 					)
 				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
 					(stroke
 						(width 0)
 						(type default)
@@ -1286,20 +1225,10 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
 					(stroke
 						(width 0)
 						(type default)
@@ -1310,31 +1239,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -1345,11 +1250,11 @@
 					)
 				)
 			)
-			(symbol "DMN67D7L_1_1"
-				(pin input line
-					(at -5.08 0 0)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "G"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1365,27 +1270,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2065,12 +1952,6 @@
 		(color 0 0 0 0)
 		(uuid "a8908ec0-ab03-4d45-b94c-5ee31c676ee9")
 	)
-	(junction
-		(at 58.42 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbdfbeb6-81f0-41d0-a4e5-c6febd34541a")
-	)
 	(wire
 		(pts
 			(xy 228.6 115.57) (xy 228.6 113.03)
@@ -2093,16 +1974,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 129.54) (xy 58.42 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ac5a136-0dcd-430c-81c6-7aca18f899d1")
-	)
-	(wire
-		(pts
 			(xy 111.76 128.27) (xy 100.33 128.27)
 		)
 		(stroke
@@ -2113,7 +1984,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 132.08) (xy 71.12 133.35)
+			(xy 71.12 130.81) (xy 71.12 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2373,7 +2244,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 119.38) (xy 71.12 121.92)
+			(xy 71.12 119.38) (xy 71.12 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2453,36 +2324,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 127) (xy 63.5 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebe6dc8c-00ba-40a6-8572-0be04407c0ff")
-	)
-	(wire
-		(pts
-			(xy 55.88 127) (xy 58.42 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f30fa956-c616-4bab-b7b1-3aa7bf4fcd46")
-	)
-	(wire
-		(pts
-			(xy 58.42 137.16) (xy 58.42 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3d51e91-f548-44be-9588-b5719afa14b0")
-	)
-	(wire
-		(pts
 			(xy 34.29 59.69) (xy 34.29 60.96)
 		)
 		(stroke
@@ -2546,28 +2387,6 @@
 		(uuid "1a634dfd-4fe7-44e6-99f8-2e3dead90cbc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 71.12 144.8624 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_TERM"
-		(shape input)
-		(at 55.88 127 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f019000-f7d1-489a-ac96-30d031785e2b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.4001 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3322,72 +3141,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 138.43 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "78ba9589-f9a9-47e7-9fe8-f50e09abec48")
-		(property "Reference" "#PWR034"
-			(at 58.42 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 58.42 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "299b3a99-bb28-4393-a8a8-33b920706a5c")
-		)
-		(instances
-			(project "distance_sensor_module"
-				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/90949567-0ab7-451b-993c-0e13cdf7932f"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 34.29 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4070,17 +3823,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:DMN67D7L")
-		(at 68.58 127 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 71.12 127 270)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d684c547-92e2-4973-98ac-0eb04c186861")
-		(property "Reference" "Q1"
-			(at 74.93 125.7299 0)
+		(uuid "fe5f6e3c-48a2-4932-8b60-d30c794751db")
+		(property "Reference" "JP1"
+			(at 74.93 125.7299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4088,8 +3841,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DMN67D7L"
-			(at 74.93 128.2699 0)
+		(property "Value" "CAN_TERM"
+			(at 74.93 128.2699 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4097,7 +3850,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DMN67D7L-7:SOT91P240X110-3N"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 73.66 124.46 0)
 			(effects
 				(font
@@ -4106,7 +3859,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.diodes.com/assets/Datasheets/DMN67D7L.pdf"
+		(property "Datasheet" "~"
 			(at 68.58 139.7 0)
 			(effects
 				(font
@@ -4115,7 +3868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.21A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+		(property "Description" "Solder Jumper, 2-pole, open. Bridge only at the end of the CAN bus"
 			(at 68.58 127 0)
 			(effects
 				(font
@@ -4125,18 +3878,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "166b9040-a0f1-4299-a6f5-53011c6e9d5b")
+			(uuid "11577aed-f2fe-4c89-b949-b281d25df6a6")
 		)
 		(pin "2"
-			(uuid "c67ebc57-9384-42bf-99b7-c8e046788ba5")
-		)
-		(pin "3"
-			(uuid "ed5e9090-0a00-4a37-bccf-870f8b9e35dd")
+			(uuid "c54a94b9-bd02-4566-a762-3f9a0ee9bfc2")
 		)
 		(instances
 			(project ""
 				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/90949567-0ab7-451b-993c-0e13cdf7932f"
-					(reference "Q1")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -4615,76 +4365,6 @@
 			(project ""
 				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/90949567-0ab7-451b-993c-0e13cdf7932f"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 58.42 133.35 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb50cf76-7e41-4729-88de-b17e5cadaf0c")
-		(property "Reference" "R10"
-			(at 60.96 132.0799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 60.96 134.6199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 57.404 133.096 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 58.42 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 58.42 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "53f6e70b-4170-4de2-b8a0-fa36ef7337ec")
-		)
-		(pin "2"
-			(uuid "02f9bc8d-8208-468b-bad7-898cf41297a7")
-		)
-		(instances
-			(project "distance_sensor_module"
-				(path "/0577ab01-2864-405a-9ec2-3e35f3329540/90949567-0ab7-451b-993c-0e13cdf7932f"
-					(reference "R10")
 					(unit 1)
 				)
 			)

@@ -3065,6 +3065,10 @@
 		(at 198.12 91.44)
 		(uuid "b44d3a79-05c4-4285-bd0f-49429c7eac26")
 	)
+	(no_connect
+		(at 198.12 119.38)
+		(uuid "046515f8-0585-46b8-85af-74c3ebbbbabf")
+	)
 	(wire
 		(pts
 			(xy 21.59 125.73) (xy 21.59 127)
@@ -3634,16 +3638,6 @@
 			(type default)
 		)
 		(uuid "8717cf7e-5ffe-470e-ad55-f405302bfc1e")
-	)
-	(wire
-		(pts
-			(xy 187.96 119.38) (xy 198.12 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88b6102b-b667-476f-8611-2ec53312ea5b")
 	)
 	(wire
 		(pts
@@ -4939,28 +4933,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_TERM"
-		(shape input)
-		(at 187.96 119.38 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fae56827-694e-4820-80de-0bcaf06f9713")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.4801 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)

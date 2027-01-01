@@ -1240,6 +1240,10 @@
 		(color 0 0 0 0)
 		(uuid "f61dec99-e7fe-4640-9cb8-19d1623ab1c9")
 	)
+	(no_connect
+		(at 119.38 101.6)
+		(uuid "6eee6ea0-7838-4a9d-95cf-b765fbbd509e")
+	)
 	(wire
 		(pts
 			(xy 153.67 92.71) (xy 153.67 93.98)
@@ -1249,16 +1253,6 @@
 			(type default)
 		)
 		(uuid "03f734ea-581b-4de8-a978-a79e9572ba35")
-	)
-	(wire
-		(pts
-			(xy 119.38 101.6) (xy 119.38 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0603685f-ab38-472b-8646-a7515b2995bd")
 	)
 	(wire
 		(pts

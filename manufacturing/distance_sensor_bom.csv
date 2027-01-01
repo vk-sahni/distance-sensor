@@ -1,5 +1,5 @@
 Designator,Quantity,Value,Manufacturer part,Package,Note
-"C1, C2, C3, C4, C5, C7, C8, C19, C23, C24, C25, C27, C29, C31",14,0.1uF,,0402,"Ceramic X5R/X7R, 10V or higher"
+"C1, C2, C3, C4, C5, C7, C8, C19, C23, C24, C25, C27, C29, C31, C36",15,0.1uF,,0402,"Ceramic X5R/X7R, 10V or higher"
 "C6, C28",2,4.7uF,,0402,"Ceramic X5R/X7R, 10V or higher"
 "CR1, CR2, CR3, CR4",4,ESD9C3.3ST5G,ESD9C3.3ST5G,CR_ESD9C3.3ST5G_ONS,
 D1,1,Red,,0402,Part number to be chosen

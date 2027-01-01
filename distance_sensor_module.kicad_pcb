@@ -11653,7 +11653,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead_Small"
+		(property "Value" "BLM15PX601SN1D"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "59bacea8-2694-4ba9-a254-5054f329d2ed")

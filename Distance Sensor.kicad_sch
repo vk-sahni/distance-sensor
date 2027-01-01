@@ -2513,7 +2513,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead_Small"
+		(property "Value" "BLM15PX601SN1D"
 			(at 215.8619 85.09 90)
 			(effects
 				(font
